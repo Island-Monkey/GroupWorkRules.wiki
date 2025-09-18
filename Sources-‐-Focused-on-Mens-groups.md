@@ -1,0 +1,13 @@
+## Key Sources & References
+
+| Title / Author / Organization | Focus / What it Offers | Notes / Highlights | Link |
+|---|---|---|---|
+| *Rules, Agreements, and Guidelines for Men’s Groups* (from *A Circle of Men* by Bill Kauth) | A classic manual for men’s support groups | Detailed list of ground rules, agreements, guiding principles | [digitalcollections.library.gsu.edu](https://digitalcollections.library.gsu.edu/digital/api/collection/gsv/id/837/download?utm_source=chatgpt.com) |
+| *Men’s Group Ground Rules* — Mankind Project UK | Core ground rules for men’s groups | Confidentiality, punctuality, nonviolence, ethical boundaries | [mankindprojectuki.org](https://mankindprojectuki.org/mens-group-ground-rules?utm_source=chatgpt.com) |
+| *The Laws and Guidelines* — Men’s Group Manual | Foundational “laws” plus operational guidelines | “Take responsibility,” “Tell the truth,” “Maintain confidentiality,” plus logistics | [mensgroupmanual.com](https://mensgroupmanual.com/page35.html?utm_source=chatgpt.com) |
+| *Men’s Group Rules and Guidelines* — MensGroup.com | Practical rules for peer men’s groups | Confidentiality, respect, participation, zero tolerance for bullying | [mensgroup.com](https://mensgroup.com/mens-group-rules-and-guidelines/?utm_source=chatgpt.com) |
+| *Establishing Effective Ground Rules for Group Therapy* (ICANotes) | General group therapy guidelines | Covers confidentiality, respect, tailoring rules to context | [icanotes.com](https://www.icanotes.com/2024/02/20/establishing-effective-ground-rules-for-successful-group-therapy/?utm_source=chatgpt.com) |
+| *Group Therapy: How To Provide Effective Sessions* — PositivePsychology.com | Theory + best practices | Group dynamics, stages, facilitation | [positivepsychology.com](https://positivepsychology.com/group-therapy/?utm_source=chatgpt.com) |
+| *How to Start a Men’s (or Women’s) Group* (Andrew Horn) | Advice on group setup | Frameworks, communication rules, grassroots approach | [andrewhorn.substack.com](https://andrewhorn.substack.com/p/how-to-start-a-mens-group-the-definitive?utm_source=chatgpt.com) |
+| *Creating and Facilitating Peer Support Groups* — Community Tool Box | Peer support group guidelines | Roles, facilitator traits, scheduling, structure | [ctb.ku.edu](https://ctb.ku.edu/en/table-of-contents/implement/enhancing-support/peer-support-groups/main?utm_source=chatgpt.com) |
+| *APA Guidelines for Psychological Practice with Boys and Men* | Professional / clinical ethics | Focus on ethics, identity, masculinity in psychology | [apa.org](https://www.apa.org/about/policy/boys-men-practice-guidelines.pdf?utm_source=chatgpt.com) |
